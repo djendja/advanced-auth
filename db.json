@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "alice@example.com",
+      "password": "password123",
+      "name": "Alice Chen"
+    },
+    {
+      "id": 2,
+      "email": "andjela@icrc.org",
+      "password": "admin123",
+      "name": "andjela"
+    }
+  ]
+}
